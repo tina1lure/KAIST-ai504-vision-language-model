@@ -1,4 +1,4 @@
-# AI504 Vision-Language Model
+# KAIST AI504 Vision-Language Model
 
 A small visual question answering model built for AI504 Project 3. The model uses a ResNet-18 encoder and a GPT-2 decoder to predict answer tokens conditioned on an image and a question.
 
